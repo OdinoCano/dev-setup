@@ -5,6 +5,7 @@ Scripts de automatización para preparar un entorno de desarrollo en Distros GNU
 ## Contenido
 - `setup-ubuntu-asdf.sh`: instalación y configuración integral con asdf, Homebrew, Docker, Flatpak/Snap y utilidades de desarrollo.
 - `setup_dev.sh`: instalación rápida de runtimes (Node.js, pnpm, SDKMAN, Rust, Homebrew) y utilidades básicas.
+- [`windows/`](windows/README.md): herramientas de desarrollo, Claude Code y OpenCode en Windows.
 
 ## Requisitos previos
 - Distribución GNU Linux con acceso a `sudo`.

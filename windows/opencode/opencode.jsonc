@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["@dietrichgebert/ponytail"],
+  "mcp": {
+    "servers": {
+      "framex": {
+        "type": "remote",
+        "url": "http://localhost:47017/mcp"
+      },
+      "rea": {
+        "type": "local",
+        "command": ["cmd", "/c", "rea", "mcp"]
+      },
+      // Token: variable de entorno de usuario MCPDESK_TOKEN. Nunca lo escribas aqui.
+      "mcpdesk": {
+        "type": "remote",
+        "url": "http://127.0.0.1:8787/mcp",
+        "headers": { "Authorization": "Bearer {env:MCPDESK_TOKEN}" }
+      }
+    }
+  }
+}
